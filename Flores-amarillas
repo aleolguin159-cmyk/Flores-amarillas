@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Flores Amarillas 🌼💛</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(to top, #fff8e1, #fffde7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+    }
+    h1 {
+      color: #fdd835;
+      text-shadow: 1px 1px 2px #b58900;
+      margin-bottom: 20px;
+    }
+    .flower {
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, #fdd835 40%, #fbc02d 70%);
+      border-radius: 50%;
+      position: relative;
+      animation: spin 6s linear infinite;
+    }
+    .flower::before, .flower::after {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, #fdd835 40%, #fbc02d 70%);
+      border-radius: 50%;
+      top: 0; left: 0;
+    }
+    .flower::before {
+      transform: rotate(60deg);
+    }
+    .flower::after {
+      transform: rotate(-60deg);
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .center {
+      width: 50px;
+      height: 50px;
+      background: #795548;
+      border-radius: 50%;
+      position: absolute;
+      top: 35px;
+      left: 35px;
+    }
+    p {
+      margin-top: 25px;
+      font-size: 1.2em;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <h1>💛 Feliz 21 de Septiembre, mi amor 💛</h1>
+  <div class="flower">
+    <div class="center"></div>
+  </div>
+  <p>Un ramo de flores amarillas solo para ti 🌼✨</p>
+</body>
+</html>
